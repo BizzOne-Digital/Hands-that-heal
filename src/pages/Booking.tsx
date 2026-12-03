@@ -24,8 +24,8 @@ const Booking = () => {
 
   // Fire Google Ads conversion when booking page is visited
   useEffect(() => {
-    if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag('event', 'conversion', { send_to: 'AW-18207080252/REQmCKL7-sgcELz-5-lD' });
+    if (typeof window !== "undefined" && window.gtag) {
+      window.gtag('event', 'conversion', { send_to: 'AW-18207080252/REQmCKL7-sgcELz-5-lD' });
     }
   }, []);
 
